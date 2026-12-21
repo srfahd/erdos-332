@@ -6,37 +6,37 @@ AI-assisted research note for external review. The development and checks are de
 
 ## 1. Statement
 
-Use $\mathbb N=\{1,2,\ldots\}$. The test sets $F,E,B$ in §§1–3 lie in $\mathbb N$. Auxiliary shifts in §§4–6 may be integers of either sign. An integer interval of length $k$ consists of $k$ integers. Let $A\subseteq\mathbb N$ and put
+Use $`\mathbb N=\{1,2,\ldots\}`$. The test sets $F,E,B$ in §§1–3 lie in $\mathbb N$. Auxiliary shifts in §§4–6 may be integers of either sign. An integer interval of length $k$ consists of $k$ integers. Let $A\subseteq\mathbb N$ and put
 
-$$
-D(A)=\{d\ge1:\#\{a\in A:a+d\in A\}=\infty\}.
-$$
+```math
+D(A)=\{d\ge1:\left|\{a\in A:a+d\in A\}\right|=\infty\}.
+```
 
-[Erdős problem 332](https://www.erdosproblems.com/332) asks for sufficient conditions on $A$ for $D(A)$ to have bounded gaps. We give an if-and-only-if condition in terms of **finite sumset cardinalities**. For a direct answer stated entirely as hypotheses on the input sets, see Theorems 5 and 7 in §§5–6. They give two sufficient conditions beyond positive upper Banach density, with sharp thresholds. We use positive differences throughout. For infinite $A$, syndeticity is equivalent to that of $\{0\}\cup D(A)\cup(-D(A))$ on the integers. Finite $A$ fail both tests.
+[Erdős problem 332](https://www.erdosproblems.com/332) asks for sufficient conditions on $A$ for $D(A)$ to have bounded gaps. We give an if-and-only-if condition in terms of **finite sumset cardinalities**. For a direct answer stated entirely as hypotheses on the input sets, see Theorems 5 and 7 in §§5–6. They give two sufficient conditions beyond positive upper Banach density, with sharp thresholds. We use positive differences throughout. For infinite $A$, syndeticity is equivalent to that of $`\{0\}\cup D(A)\cup(-D(A))`$ on the integers. Finite $A$ fail both tests.
 
 A set is **syndetic** if it meets every interval of some fixed positive integer length. It is **thick** if it contains intervals of every finite length. A **Sidon set** here has distinct positive pair differences.
 
-For $F=\{b_1<\cdots<b_{2m}\}$ put $g_j=b_{2j}-b_{2j-1}$ for $1\le j\le m$. Call $F$ a test of size $m$ if it is Sidon and
+For $`F=\{b_1<\cdots<b_{2m}\}`$ put $g_j=b_{2j}-b_{2j-1}$ for $1\le j\le m$. Call $F$ a test of size $m$ if it is Sidon and
 
-$$
+```math
 g_{j+1}=g_j+1\qquad(1\le j<m).
-$$
+```
 
 For a finite set $F$ define its sumset deficit on $A$ at a positive integer $x$ by
 
-$$
+```math
 L_A(F,x)=|F|\,|A\cap[1,x]|- |F+(A\cap[1,x])|.
-$$
+```
 
 **Theorem 1.** The following conditions are equivalent.
 
 1. $D(A)$ is syndetic.
 2. For some $m\ge1$, every test $F$ of size $m$ satisfies $\sup_x L_A(F,x)=\infty$.
-3. For every infinite Sidon set $B=\{b_1<b_2<\cdots\}$ for which
-   $$
-   \lim_{m\to\infty}\frac1m\#\{1\le j<m:g_{j+1}=g_j+1\}=1,
-   $$
-   some finite initial segment $F$ of $B$ satisfies $\sup_x L_A(F,x)=\infty$.
+3. For every infinite Sidon set $`B=\{b_1<b_2<\cdots\}`$ satisfying the limit below, some finite initial segment $F$ of $B$ satisfies $\sup_x L_A(F,x)=\infty$.
+
+```math
+\lim_{m\to\infty}\frac{1}{m}\left|\{1\le j<m:g_{j+1}=g_j+1\}\right|=1.
+```
 
 All three remain equivalent if the tests in 2 and 3 are restricted by $b_{i+2}>H(b_i)$ for any one prescribed function $H:\mathbb N\to\mathbb N$. Here and below a condition on indices applies whenever the indices exist. For example $H(x)=2^{2^x}$ is allowed. Test configurations exist for every $m$, as follows also by taking $C=\mathbb N$ in Lemma 3 below.
 
@@ -48,40 +48,40 @@ These are tests for the cardinality of ordinary sumsets. They do not require fir
 
 We give the proof for $A_1,\ldots,A_s$, $s\ge1$, treating the intersection asked about on [page 50 of Erdős and Graham](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=46). Write $D=\bigcap_i D(A_i)$. Replace $L_A(F,x)$ in the theorem by
 
-$$
+```math
 L(F,x)=\sum_{\substack{u,v\in F\\u<v}}\min_{1\le i\le s} L_{A_i}(\{u,v\},x).
-$$
+```
 
 For $s=1$ the boundedness test agrees with that in Theorem 1. Indeed, a sum with $r\ge1$ representations contributes $r-1$ to the original deficit and $\binom r2$ to the pair sum, and $r\le |F|$. The empty set causes no difficulty.
 
-**Lemma 2.** Let $C=\mathbb N\setminus D$ with $\mathbb N=\{1,2,\ldots\}$. Then $\sup_x L(F,x)<\infty$ iff every positive difference in $F$ belongs to $C$.
+**Lemma 2.** Let $C=\mathbb N\setminus D$ with $`\mathbb N=\{1,2,\ldots\}`$. Then $\sup_x L(F,x)<\infty$ iff every positive difference in $F$ belongs to $C$.
 
 For $u<v$ the two-point deficit counts the pairs $a,a+(v-u)$ of $A_i$ in $[1,x]$. These counts increase weakly with $x$. Their minimum tends to infinity exactly when each does. The sum has finitely many terms, proving the lemma. Equivalently, for each pair of translates there is at least one $i$ for which they have finite intersection. That $i$ may depend on the pair.
 
 **Lemma 3 (adding a pair).** Suppose $C$ is thick and $E$ is finite with positive differences in $C$. Given $d\in C$ and an arbitrary bound $R$, we may append $t,t+d$ so that every difference between a new and an old point belongs to $C$ and exceeds $\max(R,d,\operatorname{diam} E)$. Each such cross difference occurs at most twice. If $d$ is absent among the old differences, all cross differences are distinct.
 
-Indeed, put $M=\max(E\cup\{0\})$. Choose an interval $[z,z+M+d]\subset C$ with $z>\max(0,R,d,M)$ and set $t=z+M$. Such an interval exists by taking a sufficiently long interval in $C$ and discarding an initial portion. The cross differences are $t-e,t+d-e$ for $e\in E$. Each list has distinct entries and a coincidence across lists requires two old points at distance $d$. This proves all assertions, with empty diameter taken as zero. By increasing $R$ we can impose the two-step growth condition at both new points, since their two predecessors at distance two in index are old.
+Indeed, put $`M=\max(E\cup\{0\})`$. Choose an interval $[z,z+M+d]\subset C$ with $z>\max(0,R,d,M)$ and set $t=z+M$. Such an interval exists by taking a sufficiently long interval in $C$ and discarding an initial portion. The cross differences are $t-e,t+d-e$ for $e\in E$. Each list has distinct entries and a coincidence across lists requires two old points at distance $d$. This proves all assertions, with empty diameter taken as zero. By increasing $R$ we can impose the two-step growth condition at both new points, since their two predecessors at distance two in index are old.
 
-**Proof of Theorem 1 and its intersection version.** If every length-$k$ interval meets $D$, the paired gaps of any size-$k$ test meet $D$. Lemma 2 proves 2. In an infinite test from 3 there must be arbitrarily long runs of consecutive unit increments. Otherwise a fixed positive proportion of the increments would fail. Thus a finite prefix already contains a pair with difference in $D$. This proves 3, also under any additional growth requirement.
+**Proof of Theorem 1 and its intersection version.** If every interval of length $k$ meets $D$, the paired gaps of any test of size $k$ meet $D$. Lemma 2 proves 2. In an infinite test from 3 there must be arbitrarily long runs of consecutive unit increments. Otherwise a fixed positive proportion of the increments would fail. Thus a finite prefix already contains a pair with difference in $D$. This proves 3, also under any additional growth requirement.
 
 Conversely, suppose $C$ is thick. To obtain a finite test, select an interval of $m$ consecutive values in $C$. Starting from the empty set, add a pair for each in increasing order by Lemma 3 with $R$ at least the last value of the interval. No later target in this interval can be an earlier cross difference. This gives a Sidon set with bounded deficit and refutes 2.
 
 For 3 start with any finite Sidon seed $E$ allowed by Lemma 2. If its size is odd, append one point making fresh, distinct differences in $C$ larger than every old difference. The same interval argument as in Lemma 3, with just $t$, works and allows the growth bound. At stage $k=1,2,\ldots$ do the following.
 
 * Append a pair realizing the least still missing member of $C$ by Lemma 3. This always exists since the current set is finite.
-* Choose a length-$k$ interval in $C$ above the new diameter. Append $k$ pairs for its values in increasing order, keeping the cross differences above the whole interval at every step.
+* Choose a interval of length $k$ in $C$ above the new diameter. Append $k$ pairs for its values in increasing order, keeping the cross differences above the whole interval at every step.
 
 Every finite stage remains Sidon with all differences in $C$. Every $d\in C$ is eventually realized, since at each stage at least the least missing value becomes represented. Up to and including stage $k$ there are at most $2k+O_E(1)$ failed increments, including transitions between stages. Even at the start of stage $k$ there are at least $k(k-1)/2$ completed pairs. This proves the required limit for the full sequence. Lemma 2 gives bounded deficit on every finite prefix. The empty seed suffices to refute 3. This proves the extension statement as well. $\square$
 
 ## 3. Multiplicities in the obstruction
 
-For a set $B$ of positive integers write $r_B(d)=\#\{b\in B:b+d\in B\}$ for $d>0$.
+For a set $B$ of positive integers write $`r_B(d)=\left|\{b\in B:b+d\in B\}\right|`$ for $d>0$.
 
-**Theorem 4.** For any thick $C$ and any $f:C\to\{2,3,\ldots\}\cup\{\infty\}$ there is an infinite $B$ with $r_B=f$ on $C$ and zero off $C$. Alternatively, for any $Q\subseteq C$ we can realize exactly $C$ as the set of positive differences and exactly $Q$ as the set of positive recurrent differences, with every other represented difference used at most twice. In both assertions we can require the unit-increment limit of Theorem 1 and arbitrary two-step growth.
+**Theorem 4.** For any thick $C$ and any $`f:C\to\{2,3,\ldots\}\cup\{\infty\}`$ there is an infinite $B$ with $r_B=f$ on $C$ and zero off $C$. Alternatively, for any $Q\subseteq C$ we can realize exactly $C$ as the set of positive differences and exactly $Q$ as the set of positive recurrent differences, with every other represented difference used at most twice. In both assertions we can require the unit-increment limit of Theorem 1 and arbitrary two-step growth.
 
 For the first assertion start empty. List the elements of $C$ in an infinite schedule visiting each infinitely often, for instance by concatenating its successive finite initial segments. At stage $k$ take the scheduled value $d$ and append a pair if its multiplicity is still below the target. Then append a block of $k$ pairs exactly as in the proof of Theorem 1, using fresh consecutive values above the current diameter. By Lemma 3 all cross differences are fresh at the step when created and each gets multiplicity at most two at that step. Only the internal difference of a scheduled pair can raise an already positive count. The targets are thus respected and eventually attained for finite targets, and the infinite ones are visited without bound. The same count of failed increments applies.
 
-For the second assertion use the same schedule and append a scheduled pair if $d\in Q$ or if $d$ is still missing. A distance outside $Q$ can occur first as a cross difference of multiplicity at most two or as an internal difference of multiplicity one, and is never used again. The uniform bound two is best possible. If $Q=\{q\}$ choose two representations $(x,x+q)$ and $(y,y+q)$ with $y>x+q$. Then $y-x>q$ occurs twice. For $Q=\varnothing$ Theorem 1's construction gives multiplicity one. $\square$
+For the second assertion use the same schedule and append a scheduled pair if $d\in Q$ or if $d$ is still missing. A distance outside $Q$ can occur first as a cross difference of multiplicity at most two or as an internal difference of multiplicity one, and is never used again. The uniform bound two is best possible. If $`Q=\{q\}`$ choose two representations $(x,x+q)$ and $(y,y+q)$ with $y>x+q$. Then $y-x>q$ occurs twice. For $Q=\varnothing$ Theorem 1's construction gives multiplicity one. $\square$
 
 ## 4. Why cardinality alone misses some cases
 
@@ -95,31 +95,31 @@ Here is a sufficient condition involving only counts of elements of the input se
 
 Let $w_1,w_2,\ldots$ be positive integers, $S_j=\sum_{i=1}^j w_i$, $S_0=0$, and $P_j$ the set of all subset sums of the first $j$ weights, including zero. We count distinct values. Assume that for an integer $K\ge1$,
 
-$$
+```math
  w_{j+1}\le 2S_j+K\qquad(j\ge0).
-$$
+```
 
 **Theorem 5.** Suppose for each $i=1,\ldots,s$ there is a sequence $(n,x)$ with both coordinates tending to infinity and $|(x+P_n)\cap A_i|/|P_n|\to1$. The sequences of translates and indices may differ with $i$. Then $\bigcap_i D(A_i)$ meets every interval of $K$ consecutive positive integers.
 
 *Proof.* Fix $j$ and $n>j$. Let $T$ be the set of subset sums of weights $j+1$ through $n$. Then $P_n=P_j+T$, so $|T|\ge |P_n|/|P_j|$. For any $u,v\in P_j$ with $u<v$, a missing point of $x+P_n$ rules out at most two choices of $t\in T$ for placing the pair $x+t+u,x+t+v$. Eventually fewer than $|P_n|/(2|P_j|)$ points are missing. Thus there is such a pair in $A_i$, with its smaller endpoint arbitrarily large. This proves that every positive difference in every $P_j$ belongs to the common recurrent set. The argument does not require distinct subset-sum representations.
 
-Write $V_j=P_j-P_j$. It has endpoints $\pm S_j$ and successive gaps at most $K$ by induction from $V_0=\{0\}$. In fact $V_{j+1}$ is the union of the translates of $V_j$ by $-w_{j+1},0,w_{j+1}$. The gaps between consecutive hulls, when disjoint, are $w_{j+1}-2S_j\le K$. Where they overlap, the gaps cannot increase, since their endpoints are included. As $S_j\to\infty$ the result follows. $\square$
+Write $V_j=P_j-P_j$. It has endpoints $\pm S_j$ and successive gaps at most $K$ by induction from $`V_0=\{0\}`$. In fact $V_{j+1}$ is the union of the translates of $V_j$ by $-w_{j+1},0,w_{j+1}$. The gaps between consecutive hulls, when disjoint, are $w_{j+1}-2S_j\le K$. Where they overlap, the gaps cannot increase, since their endpoints are included. As $S_j\to\infty$ the result follows. $\square$
 
 **Corollary 6 (an independent hypothesis on each input).** For each $A_i$ separately allow either positive upper Banach density, or the hypothesis of Theorem 5 with $K=1$ and patterns $x+q_i P_n$ for a fixed positive integer $q_i$. Even the weights may differ from one input to another. Then the common recurrent set is syndetic.
 
-Indeed, each input of the second kind supplies all multiples of $q_i$ by the same proof with distances scaled. Let $q$ be their least common multiple, or 1 for the empty family. In $q\mathbb Z$ choose a maximal finite family $F$ of shifts such that for each distinct pair at least one of the positive-density inputs has finite intersection between the two translates. Such a maximal family exists. Color each pair by one witnessing input and use the finite Ramsey theorem and §4, since any clique of color $i$ has size at most $1/\delta_i$ where $\delta_i$ is that input's upper Banach density. If there are no positive-density inputs use $F=\{0\}$. Each $z\in q\mathbb Z$ above $\max F$ has $z-f$ in every $D(A_i)$ for some $f\in F$ by maximality. For each $a\ge1$ choose $z$ to be the first multiple of $q$ at least $a+\max F$. Then $z-f$ lies between $a$ and $a+q-1+\max F-\min F$, as required. $\square$
+Indeed, each input of the second kind supplies all multiples of $q_i$ by the same proof with distances scaled. Let $q$ be their least common multiple, or 1 for the empty family. In $q\mathbb Z$ choose a maximal finite family $F$ of shifts such that for each distinct pair at least one of the positive-density inputs has finite intersection between the two translates. Such a maximal family exists. Color each pair by one witnessing input and use the finite Ramsey theorem and §4, since any clique of color $i$ has size at most $1/\delta_i$ where $\delta_i$ is that input's upper Banach density. If there are no positive-density inputs use $`F=\{0\}`$. Each $z\in q\mathbb Z$ above $\max F$ has $z-f$ in every $D(A_i)$ for some $f\in F$ by maximality. For each $a\ge1$ choose $z$ to be the first multiple of $q$ at least $a+\max F$. Then $z-f$ lies between $a$ and $a+q-1+\max F-\min F$, as required. $\square$
 
 **Sharpness in the weights.** If the bound on $w_{j+1}-2S_j$ is dropped, even the full set $P=\bigcup_j P_j$ can fail. Take $w_j=4^{j-1}$. Every positive difference has a largest nonzero signed digit and so lies in some $[w_j-S_{j-1},w_j+S_{j-1}]$. These intervals have unbounded intervening gaps. Full translated copies of each $P_n$ occur arbitrarily far out by adding a later weight. Even replacing the constant 2 by $2+\eta$ for any $\eta>0$ fails, using $w_1=1$ and $w_{j+1}=\lceil(2+\eta)S_j\rceil$ for $j\ge1$. Here $w_j-S_{j-1}$ increases strictly and the same interval argument applies. In these examples use $A=1+P$ to ensure positivity. The gap bound $K$ itself is attained by $w_j=K3^{j-1}$, for which all differences are multiples of $K$.
 
-**Sharpness in the density, even uniformly in the level.** Take $w_j=3^{j-1}$. The full $P$ consists of the nonnegative integers with ternary digits in $\{0,1\}$. Its translate by 1 has zero upper Banach density, since every interval of length $3^h$ meets at most two aligned blocks of that length and each contains at most $2^h$ points. It meets the hypotheses with $K=1$ by adding a single later weight to each pattern and translating by 1.
+**Sharpness in the density, even uniformly in the level.** Take $w_j=3^{j-1}$. The full $P$ consists of the nonnegative integers with ternary digits in $`\{0,1\}`$. Its translate by 1 has zero upper Banach density, since every interval of length $3^h$ meets at most two aligned blocks of that length and each contains at most $2^h$ points. It meets the hypotheses with $K=1$ by adding a single later weight to each pattern and translating by 1.
 
 Fix any $\epsilon>0$. Number digit positions starting at zero. Choose disjoint blocks of consecutive positions $[l_j,r_j)$ with $l_j\to\infty$, leaving at least one unused position between blocks, and $\sum_j 2^{-(r_j-l_j)}<\epsilon$. Retain exactly those members of $P$ having no block entirely filled with ones, and add 1 to all retained numbers to form $A$. At every level $n$ a fraction at least $1-\epsilon$ of $P_n$ survives, by the union bound. Moreover the same fraction occurs in arbitrarily distant copies $1+3^h+P_n$ by taking $h\ge n$ in a gap between the chosen blocks.
 
 Yet $D(A)$ is not syndetic. In the unique balanced ternary expansion of a difference of members of $P$, each signed digit is the literal difference of the corresponding digits. Uniqueness follows by reducing modulo 3 and iterating. Therefore no difference of retained numbers can have signed digit $+1$ on a whole forbidden block. Set $M_j=\sum_{h=l_j}^{r_j-1}3^h$. All integers in
 
-$$
+```math
 \left[M_j-\frac{3^{l_j}-1}{2},\ M_j+\frac{3^{l_j}-1}{2}\right]
-$$
+```
 
 have that forbidden pattern, since the low signed digits fill the indicated offsets by the induction in Theorem 5 with $K=1$. These missing intervals have lengths $3^{l_j}\to\infty$. This proves that no fixed density below one suffices in Theorem 5, even for these weights, a single set, and copies present at every scale. $\square$
 
@@ -127,9 +127,9 @@ have that forbidden pattern, since the low signed digits fill the indicated offs
 
 The following condition treats the inputs separately without specifying any weights. Say that a set $A$ passes the following test for some $\delta>0$ and $C_0\ge0$. For arbitrarily large $N$ there exists $B_N\subseteq[1,N]$ with $|B_N|\ge\delta N$ such that all but at most $C_0 N$ unordered pairs $b<c$ in $B_N$ admit an integer $t\ge0$ with
 
-$$
+```math
  b+t,\ c+t\in A.
-$$
+```
 
 The shift may depend on the pair, and a single occurrence suffices. Positive upper Banach density implies this condition by taking $B_N$ from a dense interval and translating back into $[1,N]$. The converse fails even when $B_N=[1,N]$ and there are no exceptions. For instance, take superseparated pairs as in §4 with each positive distance visited infinitely often. The gaps between consecutive pairs tend to infinity, so in the tail beyond any fixed separation $M$ an interval of length $L$ meets at most $1+L/M$ pairs. This gives zero upper Banach density.
 
@@ -137,17 +137,17 @@ The shift may depend on the pair, and a single occurrence suffices. Positive upp
 
 *Proof.* Form the graph of exceptional pairs on $B_N$. It has an independent set $U_N$ of size at least
 
-$$
+```math
 \frac{|B_N|^2}{|B_N|+2C_0 N}\ \ge\ \frac{\delta^2}{\delta+2C_0}N=\rho N.
-$$
+```
 
 Indeed keep vertices preceding all their neighbors in a uniformly random ordering and apply Cauchy–Schwarz to the expected count $\sum_v 1/(1+\deg v)$.
 
 Let $F$ be any finite nonempty family of integer shifts with pairwise finite intersections of the translates of $A$. For each positive difference $d$ between shifts there is an $M_d\ge0$ bounding all $a$ for which $a,a+d\in A$. If $b,b+d\in U_N$, their nonnegative shift into $A$ forces $b\le M_d$. Thus among the translates $U_N+f$ the pairwise intersections have bounded size uniformly in $N$ for this fixed $F$. Counting their union gives
 
-$$
+```math
  |F|\rho N-O_{A,F}(1)\le N+\operatorname{diam}F.
-$$
+```
 
 Letting $N$ increase along the test sequence gives $|F|\le1/\rho$. This replaces the bound in §4 in the Ramsey and maximality argument of Corollary 6, including the case $q=1$. $\square$
 
