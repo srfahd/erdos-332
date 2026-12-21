@@ -5,13 +5,13 @@ AI-assisted research note for external review. The development and checks are de
 
 ## 1. Statement
 
-Use $\mathbb N=\{1,2,\ldots\}$. All test sets $F,E,B$ lie in $\mathbb N$. An integer interval of length $k$ consists of $k$ integers. Let $A\subseteq\mathbb N$ and put
+Use $\mathbb N=\{1,2,\ldots\}$. The test sets $F,E,B$ in §§1–3 lie in $\mathbb N$. Auxiliary shifts in §§4–6 may be integers of either sign. An integer interval of length $k$ consists of $k$ integers. Let $A\subseteq\mathbb N$ and put
 
 $$
 D(A)=\{d\ge1:\#\{a\in A:a+d\in A\}=\infty\}.
 $$
 
-[Erdős problem 332](https://www.erdosproblems.com/332) asks for sufficient conditions on $A$ for $D(A)$ to have bounded gaps. We give an if-and-only-if condition in terms of **finite sumset cardinalities**. We also give concrete hypotheses on sparse sets in §5. We use positive differences throughout. For infinite $A$, syndeticity is equivalent to that of $\{0\}\cup D(A)\cup(-D(A))$ on the integers. Finite $A$ fail both tests.
+[Erdős problem 332](https://www.erdosproblems.com/332) asks for sufficient conditions on $A$ for $D(A)$ to have bounded gaps. We give an if-and-only-if condition in terms of **finite sumset cardinalities**. For a direct answer stated entirely as hypotheses on the input sets, see Theorems 5 and 7 in §§5–6. They give two sufficient conditions beyond positive upper Banach density, with sharp thresholds. We use positive differences throughout. For infinite $A$, syndeticity is equivalent to that of $\{0\}\cup D(A)\cup(-D(A))$ on the integers. Finite $A$ fail both tests.
 
 A set is **syndetic** if it meets every interval of some fixed positive integer length. It is **thick** if it contains intervals of every finite length. A **Sidon set** here has distinct positive pair differences.
 
@@ -21,7 +21,7 @@ $$
 g_{j+1}=g_j+1\qquad(1\le j<m).
 $$
 
-For a finite set $F$ define its sumset deficit on $A$ at $x$ by
+For a finite set $F$ define its sumset deficit on $A$ at a positive integer $x$ by
 
 $$
 L_A(F,x)=|F|\,|A\cap[1,x]|- |F+(A\cap[1,x])|.
@@ -39,7 +39,7 @@ $$
 
 All three remain equivalent if the tests in 2 and 3 are restricted by $b_{i+2}>H(b_i)$ for any one prescribed function $H:\mathbb N\to\mathbb N$. Here and below a condition on indices applies whenever the indices exist. For example $H(x)=2^{2^x}$ is allowed. Test configurations exist for every $m$, as follows also by taking $C=\mathbb N$ in Lemma 3 below.
 
-There is a stronger alternative in the negative case. **Every** finite Sidon set $E$ with $\sup_x L_A(E,x)<\infty$ extends, as an initial segment, to a counterexample to 3 in which every positive integer outside $D(A)$ occurs as a difference exactly once. The growth restriction can be imposed on every newly appended element.
+There is a stronger alternative in the negative case. **Every** finite Sidon set $E$ with $\sup_x L_A(E,x)<\infty$ extends, as an initial segment, to a counterexample to 3 in which every positive integer outside $D(A)$ occurs as a difference exactly once. The growth restriction applies to each new element from index three on. It imposes no retroactive requirement on the seed.
 
 These are tests for the cardinality of ordinary sumsets. They do not require first finding the recurrent differences. The quantifiers are important. The bound on a finite deficit can depend on $F$, and no finite sampling of $A$ can certify unboundedness.
 
@@ -84,7 +84,7 @@ For the second assertion use the same schedule and append a scheduled pair if $d
 
 ## 4. Why cardinality alone misses some cases
 
-Positive upper Banach density of $A$ implies a uniform bound on the size of finite sets $F$ with bounded deficit. For example, take intervals of increasing lengths with density tending to $\delta>0$. Each fixed translate has the same limiting density along them. The pairwise intersections are finite, so $|F|\delta\le1$.
+The upper Banach density is the limit superior, as $L$ tends to infinity, of the maximal occupied fraction of an interval of $L$ consecutive positive integers. Positive upper Banach density of $A$ implies a uniform bound on the size of finite sets $F$ with bounded deficit. For example, take intervals of increasing lengths with density tending to $\delta>0$. Each fixed translate has the same limiting density along them. The pairwise intersections are finite, so $|F|\delta\le1$.
 
 For a contrasting example let $A$ be a union of pairs $x_n,x_n+d_n$, with every positive odd value visited infinitely often by $d_n$ and no even values visited. Choose $x_1=1$ and $x_{n+1}=2(x_n+d_n)+1$. The separations between blocks tend to infinity. Thus $D(A)$ is the odd numbers and arbitrarily many even translates have bounded deficit on every finite subfamily. Theorem 1 applies with $m=2$. This also shows that $A$ has zero upper Banach density by the preceding bound.
 
@@ -106,7 +106,7 @@ Write $V_j=P_j-P_j$. It has endpoints $\pm S_j$ and successive gaps at most $K$ 
 
 **Corollary 6 (an independent hypothesis on each input).** For each $A_i$ separately allow either positive upper Banach density, or the hypothesis of Theorem 5 with $K=1$ and patterns $x+q_i P_n$ for a fixed positive integer $q_i$. Even the weights may differ from one input to another. Then the common recurrent set is syndetic.
 
-Indeed, each input of the second kind supplies all multiples of $q_i$ by the same proof with distances scaled. Let $q$ be their least common multiple, or 1 for the empty family. In $q\mathbb Z$ choose a maximal finite family $F$ of shifts such that for each distinct pair at least one of the positive-density inputs has finite intersection between the two translates. Such a maximal family exists. Color each pair by one witnessing input and use the finite Ramsey theorem and §4, since any clique of color $i$ has size at most $1/\delta_i$ where $\delta_i$ is that input's upper Banach density. If there are no positive-density inputs use $F=\{0\}$. Each $z\in q\mathbb Z$ above $\max F$ has $z-f$ in every $D(A_i)$ for some $f\in F$ by maximality. These differences meet every sufficiently late interval of length $q+\max F-\min F$, which suffices. $\square$
+Indeed, each input of the second kind supplies all multiples of $q_i$ by the same proof with distances scaled. Let $q$ be their least common multiple, or 1 for the empty family. In $q\mathbb Z$ choose a maximal finite family $F$ of shifts such that for each distinct pair at least one of the positive-density inputs has finite intersection between the two translates. Such a maximal family exists. Color each pair by one witnessing input and use the finite Ramsey theorem and §4, since any clique of color $i$ has size at most $1/\delta_i$ where $\delta_i$ is that input's upper Banach density. If there are no positive-density inputs use $F=\{0\}$. Each $z\in q\mathbb Z$ above $\max F$ has $z-f$ in every $D(A_i)$ for some $f\in F$ by maximality. For each $a\ge1$ choose $z$ to be the first multiple of $q$ at least $a+\max F$. Then $z-f$ lies between $a$ and $a+q-1+\max F-\min F$, as required. $\square$
 
 **Sharpness in the weights.** If the bound on $w_{j+1}-2S_j$ is dropped, even the full set $P=\bigcup_j P_j$ can fail. Take $w_j=4^{j-1}$. Every positive difference has a largest nonzero signed digit and so lies in some $[w_j-S_{j-1},w_j+S_{j-1}]$. These intervals have unbounded intervening gaps. Full translated copies of each $P_n$ occur arbitrarily far out by adding a later weight. Even replacing the constant 2 by $2+\eta$ for any $\eta>0$ fails, using $w_1=1$ and $w_{j+1}=\lceil(2+\eta)S_j\rceil$ for $j\ge1$. Here $w_j-S_{j-1}$ increases strictly and the same interval argument applies. In these examples use $A=1+P$ to ensure positivity. The gap bound $K$ itself is attained by $w_j=K3^{j-1}$, for which all differences are multiples of $K$.
 
@@ -150,5 +150,16 @@ $$
 
 Letting $N$ increase along the test sequence gives $|F|\le1/\rho$. This replaces the bound in §4 in the Ramsey and maximality argument of Corollary 6, including the case $q=1$. $\square$
 
-**Sharpness.** For any nonnegative $h(N)\to\infty$ the allowance $Nh(N)$ fails even with $B_N=[1,N]$. Put one pair $x_d,x_d+d$ for each $d=1,2,\ldots$ in order. Choose the starts recursively with the gap after the preceding pair at least $d$ and $x_d\ge N$ for every $N$ with $h(N)\le d$. There are finitely many such $N$ for each $d$. Every fixed distance occurs only finitely often, since all sufficiently late cross gaps exceed it. Yet for any $N$, every pair of distance $d\ge h(N)$ in $[1,N]$ can be shifted forward to its designated pair. There are fewer than or equal to $Nh(N)$ remaining pairs. Thus the enlarged allowance does not even force a single positive recurrent difference. $\square$
+**Sharpness.** For any nonnegative $h(N)\to\infty$ the allowance $Nh(N)$ fails even with $B_N=[1,N]$. Put one pair $x_d,x_d+d$ for each $d=1,2,\ldots$ in order. Choose the starts recursively with the gap after the preceding pair at least $d$ and $x_d\ge N$ for every $N$ with $h(N)\le d$. There are finitely many such $N$ for each $d$. Every fixed distance occurs only finitely often, since all sufficiently late cross gaps exceed it. Yet for any $N$, every pair of distance $d\ge h(N)$ in $[1,N]$ can be shifted forward to its designated pair. At most $Nh(N)$ pairs remain. Thus the enlarged allowance does not even force a single positive recurrent difference. $\square$
 
+
+## 7. Scope and prior work
+
+The question is open-ended. The [formal statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/332.lean) explicitly leaves the assessment of proposed sufficient conditions to human judgment. Our proposed answer consists of Theorem 1 with its extension assertion and the independently stated sufficient conditions of §§5–6. The bounded-gaps conclusions also give positive lower density, divergence of the reciprocal sum by comparison with the harmonic series, and nonemptiness. We make no claim of an asymptotic density for every such set or an optimal bound in terms of ordinary density.
+
+* The classical density case is treated by [Stewart and Tijdeman](https://doi.org/10.4153/CJM-1979-085-6). The [discussion](https://www.erdosproblems.com/forum/thread/332) and [July 2026 working report](https://erdosproblemaday.com/report/332) cover the upper Banach density packing argument and the latter gives sparse realizations of arbitrary recurrent sets. §4 uses these ideas.
+* [Howe, Huffman, Kohlmeyer and Kruer](https://hexagonmath.org/pdf/2611.00782v1) give sufficient conditions using overlapping arithmetic progressions, including sparse examples. Theorem 5 uses occupancy of finite subset sums with a bound on the next weight. Theorem 7 allows a separate forward shift for each pair and gives a sharp order of the number of exceptions permitted.
+* [Protasov, §§4 and 6](https://doi.org/10.4995/agt.2013.1587) treats recurrence via translates and inverse constructions. Spacing shifts with thick allowed sets already provide realizations with unrestricted repetition, see [Li and Tu](https://arxiv.org/abs/1312.4668). The elementary observation in Lemma 2 is a translation of the recurrence condition. The additional content of Theorem 1 is the simultaneous Sidon, extension, ordered gap and growth control in the obstruction.
+* For perfect difference sets see [Cilleruelo and Nathanson](https://arxiv.org/abs/math/0609244). For prescribed multiplicities see [Hegarty, Theorem 4.2](https://arxiv.org/abs/0712.4399) and [Fang](https://doi.org/10.1137/20M1338873). In particular, multiplicities at least two on full support have prior results. Theorem 4 allows arbitrary thick support, including infinitely many forbidden distances, with additional control of the order of the paired gaps.
+
+The arguments are elementary. We claim no priority for the general methods, and invite comparisons with any overlapping results.
