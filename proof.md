@@ -1,6 +1,7 @@
 # A Sidon packing criterion for recurrent differences
 
-Fahd AfwAllah · 21 December 2026  
+Fahd AfwAllah · 21 December 2026
+
 AI-assisted research note for external review. The development and checks are described in [README.md](README.md).
 
 ## 1. Statement

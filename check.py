@@ -179,4 +179,3 @@ if __name__ == "__main__":
     check_ternary()
     check_budget()
     print("All finite checks passed.")
-
