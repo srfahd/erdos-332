@@ -121,3 +121,34 @@ $$
 $$
 
 have that forbidden pattern, since the low signed digits fill the indicated offsets by the induction in Theorem 5 with $K=1$. These missing intervals have lengths $3^{l_j}\to\infty$. This proves that no fixed density below one suffices in Theorem 5, even for these weights, a single set, and copies present at every scale. $\square$
+
+## 6. A second weakening of positive density with a sharp error budget
+
+The following condition treats the inputs separately without specifying any weights. Say that a set $A$ passes the following test for some $\delta>0$ and $C_0\ge0$. For arbitrarily large $N$ there exists $B_N\subseteq[1,N]$ with $|B_N|\ge\delta N$ such that all but at most $C_0 N$ unordered pairs $b<c$ in $B_N$ admit an integer $t\ge0$ with
+
+$$
+ b+t,\ c+t\in A.
+$$
+
+The shift may depend on the pair, and a single occurrence suffices. Positive upper Banach density implies this condition by taking $B_N$ from a dense interval and translating back into $[1,N]$. The converse fails even when $B_N=[1,N]$ and there are no exceptions. For instance, take superseparated pairs as in §4 with each positive distance visited infinitely often. The gaps between consecutive pairs tend to infinity, so in the tail beyond any fixed separation $M$ an interval of length $L$ meets at most $1+L/M$ pairs. This gives zero upper Banach density.
+
+**Theorem 7.** If each input passes this test, possibly with different parameters and different sequences of $N$, their common recurrent set is syndetic. These inputs can also replace any positive-density inputs in Corollary 6.
+
+*Proof.* Form the graph of exceptional pairs on $B_N$. It has an independent set $U_N$ of size at least
+
+$$
+\frac{|B_N|^2}{|B_N|+2C_0 N}\ \ge\ \frac{\delta^2}{\delta+2C_0}N=\rho N.
+$$
+
+Indeed keep vertices preceding all their neighbors in a uniformly random ordering and apply Cauchy–Schwarz to the expected count $\sum_v 1/(1+\deg v)$.
+
+Let $F$ be any finite nonempty family of integer shifts with pairwise finite intersections of the translates of $A$. For each positive difference $d$ between shifts there is an $M_d\ge0$ bounding all $a$ for which $a,a+d\in A$. If $b,b+d\in U_N$, their nonnegative shift into $A$ forces $b\le M_d$. Thus among the translates $U_N+f$ the pairwise intersections have bounded size uniformly in $N$ for this fixed $F$. Counting their union gives
+
+$$
+ |F|\rho N-O_{A,F}(1)\le N+\operatorname{diam}F.
+$$
+
+Letting $N$ increase along the test sequence gives $|F|\le1/\rho$. This replaces the bound in §4 in the Ramsey and maximality argument of Corollary 6, including the case $q=1$. $\square$
+
+**Sharpness.** For any nonnegative $h(N)\to\infty$ the allowance $Nh(N)$ fails even with $B_N=[1,N]$. Put one pair $x_d,x_d+d$ for each $d=1,2,\ldots$ in order. Choose the starts recursively with the gap after the preceding pair at least $d$ and $x_d\ge N$ for every $N$ with $h(N)\le d$. There are finitely many such $N$ for each $d$. Every fixed distance occurs only finitely often, since all sufficiently late cross gaps exceed it. Yet for any $N$, every pair of distance $d\ge h(N)$ in $[1,N]$ can be shifted forward to its designated pair. There are fewer than or equal to $Nh(N)$ remaining pairs. Thus the enlarged allowance does not even force a single positive recurrent difference. $\square$
+
