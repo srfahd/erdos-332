@@ -1,0 +1,8 @@
+Deficit identities: 131072
+Sidon seeds / stages: 91 / 10
+Multiplicity test: profile 290 points
+Multiplicity test: recurrent 288 points
+Weight vectors (including repeated weights): 7776
+Ternary retention / missing interval lengths: 840 / 1024 [3, 243]
+Forward-shift budget through N = 100: OK
+All finite checks passed.
