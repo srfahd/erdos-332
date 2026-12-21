@@ -28,6 +28,8 @@ Para responder directamente a la petición de hipótesis suficientes, el teorema
 * Se ejecutó dos veces `python3 check.py` y se comparó la salida con [checks.txt](checks.txt). Los ensayos incluyen 131 072 casos de colisiones, 91 semillas de Sidon, 7 776 vectores de pesos y las dos construcciones de optimalidad. Los ensayos finitos son independientes de la prueba.
 * Se compararon el [preprint de noviembre sobre progresiones](https://hexagonmath.org/pdf/2611.00782v1), [Protasov](https://doi.org/10.4995/agt.2013.1587), [Hegarty](https://arxiv.org/abs/0712.4399), [Fang](https://doi.org/10.1137/20M1338873) y los demás antecedentes de §7. Ya había varios criterios suficientes. No se encontró allí la combinación de la caracterización, la extensión y los dos criterios con sus umbrales. La búsqueda no certifica prioridad.
 
-### Próximo paso
+### Publicación y próximo paso
 
-Publicar la nota y los controles, someterlos a evaluación de Erdős Problem a Day y registrar el acuse. La valoración de si los criterios responden de forma satisfactoria a esta pregunta abierta depende de revisión externa.
+Repositorio público [srfahd/erdos-332](https://github.com/srfahd/erdos-332). Se compararon los ficheros públicos con los locales. El formulario confirmó el envío de la versión e89eb71 el 21 de diciembre de 2026 con referencia **qvnjdv**. El texto enviado y la declaración de uso de IA figuran en [SUBMISSION.md](SUBMISSION.md). Se presentó como respuesta al enunciado completo. El resultado está en cola, pendiente del dictamen externo.
+
+Cuando llegue el dictamen, contrastarlo con los teoremas 1, 5 y 7 y registrar cualquier objeción o referencia previa aquí. La recepción del envío no implica aceptación.
