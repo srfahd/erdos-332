@@ -1,8 +1,10 @@
 # A Sidon packing criterion for recurrent differences
 
-Fahd AfwAllah · 21 December 2026
+Fahd AfwAllah · 21 December 2026 · revised 22 December 2026
 
 AI-assisted research note for external review. The development and checks are described in [README.md](README.md).
+
+**Status.** This note does not settle Erdős problem 332. The revision of 22 December 2026 follows an audit made with a different AI system, which also prepared this revision. The proofs of the earlier version are unchanged, but several statements about what they achieve were too strong and the account of earlier work was incomplete. Theorem 1 is a reformulation of the conclusion. Corollary 6 and Theorem 7 cover only sets $D(A)$ to which the classical theorem for sets of positive density, called the density theorem in §4, already applies. Much of the rest overlaps with earlier work. The remarks added in this revision and §7 make this precise. These remarks contain new arguments, written and checked with the system that made the audit.
 
 ## 1. Statement
 
@@ -12,7 +14,7 @@ Use $`\mathbb N=\{1,2,\ldots\}`$. The test sets $F,E,B$ in §§1–3 lie in $\ma
 D(A)=\{d\ge1:\left|\{a\in A:a+d\in A\}\right|=\infty\}.
 ```
 
-[Erdős problem 332](https://www.erdosproblems.com/332) asks for sufficient conditions on $A$ for $D(A)$ to have bounded gaps. We give an if-and-only-if condition in terms of **finite sumset cardinalities**. For a direct answer stated entirely as hypotheses on the input sets, see Theorems 5 and 7 in §§5–6. They give two sufficient conditions beyond positive upper Banach density, with sharp thresholds. We use positive differences throughout. For infinite $A$, syndeticity is equivalent to that of $`\{0\}\cup D(A)\cup(-D(A))`$ on the integers. Finite $A$ fail both tests.
+[Erdős problem 332](https://www.erdosproblems.com/332) asks for sufficient conditions on $A$ for $D(A)$ to have bounded gaps. Theorem 1 restates the conclusion in terms of finite sumset cardinalities. It is an equivalent form of the syndeticity of $D(A)$, not an independent condition on $A$, as explained in the remark that follows it. Theorems 5 and 7 in §§5–6 are sufficient conditions stated as hypotheses on the input sets. Both apply to some sets of zero upper Banach density. Their exact scope and their overlap with earlier work are described in the remarks that follow them and in §7. We use positive differences throughout. For infinite $A$, syndeticity is equivalent to that of $`\{0\}\cup D(A)\cup(-D(A))`$ on the integers. Finite $A$ fail both tests.
 
 A set is **syndetic** if it meets every interval of some fixed positive integer length. It is **thick** if it contains intervals of every finite length. A **Sidon set** here has distinct positive pair differences.
 
