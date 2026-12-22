@@ -62,7 +62,7 @@ For $s=1$ the boundedness test agrees with that in Theorem 1. Indeed, a sum with
 
 For $u<v$ the two-point deficit counts the pairs $a,a+(v-u)$ of $A_i$ in $[1,x]$. These counts increase weakly with $x$. Their minimum tends to infinity exactly when each does. The sum has finitely many terms, proving the lemma. Equivalently, for each pair of translates there is at least one $i$ for which they have finite intersection. That $i$ may depend on the pair.
 
-**Lemma 3 (adding a pair).** Suppose $C$ is thick and $E$ is finite with positive differences in $C$. Given $d\in C$ and an arbitrary bound $R$, we may append $t,t+d$ so that every difference between a new and an old point belongs to $C$ and exceeds $\max(R,d,\operatorname{diam} E)$. Each such cross difference occurs at most twice. If $d$ is absent among the old differences, all cross differences are distinct.
+**Lemma 3 (adding a pair).** Suppose $C$ is thick and $E$ is finite with positive differences in $C$. Given $d\in C$ and an arbitrary bound $R$, we may append $t,t+d$ so that every difference between a new and an old point belongs to $C$ and exceeds $\max(R,d,\text{diam }E)$. Each such cross difference occurs at most twice. If $d$ is absent among the old differences, all cross differences are distinct.
 
 Indeed, put $`M=\max(E\cup\{0\})`$. Choose an interval $[z,z+M+d]\subset C$ with $z>\max(0,R,d,M)$ and set $t=z+M$. Such an interval exists by taking a sufficiently long interval in $C$ and discarding an initial portion. The cross differences are $t-e,t+d-e$ for $e\in E$. Each list has distinct entries and a coincidence across lists requires two old points at distance $d$. This proves all assertions, with empty diameter taken as zero. By increasing $R$ we can impose the two-step growth condition at both new points, since their two predecessors at distance two in index are old.
 
@@ -172,7 +172,7 @@ Indeed keep vertices preceding all their neighbors in a uniformly random orderin
 Let $F$ be any finite nonempty family of integer shifts with pairwise finite intersections of the translates of $A$. For each positive difference $d$ between shifts there is an $M_d\ge0$ bounding all $a$ for which $a,a+d\in A$. If $b,b+d\in U_N$, their nonnegative shift into $A$ forces $b\le M_d$. Thus among the translates $U_N+f$ the pairwise intersections have bounded size uniformly in $N$ for this fixed $F$. Counting their union gives
 
 ```math
- |F|\rho N-O_{A,F}(1)\le N+\operatorname{diam}F.
+ |F|\rho N-O_{A,F}(1)\le N+\text{diam }F.
 ```
 
 Letting $N$ increase along the test sequence gives $|F|\le1/\rho$. This replaces the bound in §4 in the Ramsey and maximality argument of Corollary 6, including the case $q=1$. $\square$

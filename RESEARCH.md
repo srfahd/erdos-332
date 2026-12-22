@@ -70,6 +70,7 @@ Entre el 21 y el 22 de diciembre se auditó el repositorio con otro sistema de I
 * Se cambió el título de la nota, que anunciaba un criterio.
 * [README.md](README.md) y [SUBMISSION.md](SUBMISSION.md) recogen las mismas correcciones.
 * Se corrigieron tres fórmulas destacadas que GitHub mostraba truncadas por el signo «menor que» y una errata.
+* Se sustituyó en otras dos fórmulas una macro que GitHub no admite, `\operatorname`, y que hacía que se mostraran como error.
 * `check.py` y `checks.txt` no se han tocado.
 
 ### Pendiente
