@@ -21,7 +21,7 @@ A set is **syndetic** if it meets every interval of some fixed positive integer 
 For $`F=\{b_1<\cdots<b_{2m}\}`$ put $g_j=b_{2j}-b_{2j-1}$ for $1\le j\le m$. Call $F$ a test of size $m$ if it is Sidon and
 
 ```math
-g_{j+1}=g_j+1\qquad(1\le j<m).
+g_{j+1}=g_j+1\qquad(1\le j\lt m).
 ```
 
 For a finite set $F$ define its sumset deficit on $A$ at a positive integer $x$ by
@@ -37,7 +37,7 @@ L_A(F,x)=|F|\,|A\cap[1,x]|- |F+(A\cap[1,x])|.
 3. For every infinite Sidon set $`B=\{b_1<b_2<\cdots\}`$ satisfying the limit below, some finite initial segment $F$ of $B$ satisfies $\sup_x L_A(F,x)=\infty$.
 
 ```math
-\lim_{m\to\infty}\frac{1}{m}\left|\{1\le j<m:g_{j+1}=g_j+1\}\right|=1.
+\lim_{m\to\infty}\frac{1}{m}\left|\{1\le j\lt m:g_{j+1}=g_j+1\}\right|=1.
 ```
 
 All three remain equivalent if the tests in 2 and 3 are restricted by $b_{i+2}>H(b_i)$ for any one prescribed function $H:\mathbb N\to\mathbb N$. Here and below a condition on indices applies whenever the indices exist. For example $H(x)=2^{2^x}$ is allowed. Test configurations exist for every $m$, as follows also by taking $C=\mathbb N$ in Lemma 3 below.
@@ -53,7 +53,7 @@ These are statements about the cardinality of ordinary sumsets. The quantifiers 
 We give the proof for $A_1,\ldots,A_s$, $s\ge1$, treating the intersection asked about on [page 50 of Erdős and Graham](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=46). Write $D=\bigcap_i D(A_i)$. Replace $L_A(F,x)$ in the theorem by
 
 ```math
-L(F,x)=\sum_{\substack{u,v\in F\\u<v}}\min_{1\le i\le s} L_{A_i}(\{u,v\},x).
+L(F,x)=\sum_{\substack{u,v\in F\\u\lt v}}\min_{1\le i\le s} L_{A_i}(\{u,v\},x).
 ```
 
 For $s=1$ the boundedness test agrees with that in Theorem 1. Indeed, a sum with $r\ge1$ representations contributes $r-1$ to the original deficit and $\binom r2$ to the pair sum, and $r\le |F|$. The empty set causes no difficulty.
@@ -73,7 +73,7 @@ Conversely, suppose $C$ is thick. To obtain a finite test, select an interval of
 For 3 start with any finite Sidon seed $E$ allowed by Lemma 2. If its size is odd, append one point making fresh, distinct differences in $C$ larger than every old difference. The same interval argument as in Lemma 3, with just $t$, works and allows the growth bound. At stage $k=1,2,\ldots$ do the following.
 
 * Append a pair realizing the least still missing member of $C$ by Lemma 3. This always exists since the current set is finite.
-* Choose a interval of length $k$ in $C$ above the new diameter. Append $k$ pairs for its values in increasing order, keeping the cross differences above the whole interval at every step.
+* Choose an interval of length $k$ in $C$ above the new diameter. Append $k$ pairs for its values in increasing order, keeping the cross differences above the whole interval at every step.
 
 Every finite stage remains Sidon with all differences in $C$. Every $d\in C$ is eventually realized, since at each stage at least the least missing value becomes represented. Up to and including stage $k$ there are at most $2k+O_E(1)$ failed increments, including transitions between stages. Even at the start of stage $k$ there are at least $k(k-1)/2$ completed pairs. This proves the required limit for the full sequence. Lemma 2 gives bounded deficit on every finite prefix. The empty seed suffices to refute 3. This proves the extension statement as well. $\square$
 

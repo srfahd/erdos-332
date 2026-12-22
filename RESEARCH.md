@@ -69,6 +69,7 @@ Entre el 21 y el 22 de diciembre se auditó el repositorio con otro sistema de I
 * Las demostraciones de la versión anterior no cambian. Las observaciones nuevas traen sus propios argumentos, escritos y comprobados con el mismo sistema que hizo la auditoría, que también preparó esta revisión.
 * Se cambió el título de la nota, que anunciaba un criterio.
 * [README.md](README.md) y [SUBMISSION.md](SUBMISSION.md) recogen las mismas correcciones.
+* Se corrigieron tres fórmulas destacadas que GitHub mostraba truncadas por el signo «menor que» y una errata.
 * `check.py` y `checks.txt` no se han tocado.
 
 ### Pendiente
