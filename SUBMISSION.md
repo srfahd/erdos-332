@@ -29,3 +29,17 @@ Section 7 distinguishes the known packing argument, separated-pair realizations 
 ## AI disclosure
 
 OpenAI Codex (GPT-6) and research agents developed the proofs, searched for prior work, wrote the note and ran the Python checks. Two separate GPT-6 agents performed adversarial reviews. No human mathematical review or formal verification is claimed.
+
+## Corrections after submission
+
+Added on 22 December 2026, after an audit of the repository made with a different AI system. Nothing above this heading has been changed. The links, the text and the AI disclosure are recorded as they were sent.
+
+* **Category.** The category selected overstates the result. The note does not settle Erdős problem 332. It contains a reformulation of the conclusion in Theorem 1, and sufficient conditions in Theorems 5 and 7 that overlap with earlier work.
+* **Erratum in the text sent.** The summary of Theorem 5 omits the range of the weight condition. It must hold for all j ≥ 0, with the empty sum for j = 0, so that w_1 ≤ K, as in proof.md. Read with j ≥ 1 the summary is false. For w = 3, 7, 21, 63, ... and K = 1 let A consist of the numbers 1+s, where s is a sum of distinct weights. Then A contains full translates of every pattern arbitrarily far out, and D(A) consists of the positive integers congruent to 0, 3 or 4 modulo 7, so it misses 1.
+* **Theorem 1.** The criterion is necessary and sufficient, but it is a reformulation of the conclusion and not a criterion on A. It holds with any set in place of D(A).
+* **Theorem 7.** A set A passes the test for some parameters exactly when D(A) contains the recurrent differences of a set of positive upper Banach density. With B = [1,N] the test says that at most C positive integers are missing from D(A). The examples of zero upper Banach density that pass the test are sets whose D(A) is of this kind.
+* **Theorem 5.** The two steps of its proof were known and, for a single set, it follows from the statement of an earlier criterion on finite blocks. For K ≥ 2 it nevertheless reaches some sets D(A) outside the scope of the density theorem and of Theorem 7. This is shown by an example in a remark added at the end of §5 of the current proof.md, which is not in the version sent.
+* **Earlier work.** The text sent does not mention the condition of Leth (1988), which some sets of zero upper Banach density satisfy, the distant-pair construction recorded by Ruzsa (1974) and a note of December 2026 with the Sidon realization of thick sets, both of which bear on the constructive direction of Theorem 1, the theorem of Erdős, Sárközy and Sós (1994) that covers the first assertion of Theorem 4 for finite multiplicities, or several notes on this problem from 2026. They are now listed in §7 of proof.md.
+* **Reviews.** The two adversarial reviews named in the AI disclosure were made by agents of the same system that wrote the note. They are not independent evidence.
+
+The audit and these corrections were made with Anthropic's Claude (Claude Code, model Claude Fable 5.2). The corrected proof.md contains new remarks with their own arguments, written and checked with that system. No human mathematical review or formal verification is claimed.
