@@ -67,6 +67,7 @@ Entre el 21 y el 22 de diciembre se auditó el repositorio con otro sistema de I
 * En [proof.md](proof.md) se añadieron la nota de estado y las observaciones que siguen a los teoremas 1, 5 y 7 y al corolario 6. Se reescribió la sección 7, se cambió el título de la sección 6 y se ajustaron las frases de presentación de las secciones 1, 4, 5 y 6 y el enunciado del teorema 4.
 * También se añadió, al final de la sección 5, una observación con un ejemplo para K ≥ 2 que separa el teorema 5 del teorema 7 y del teorema de densidad.
 * Las demostraciones de la versión anterior no cambian. Las observaciones nuevas traen sus propios argumentos, escritos y comprobados con el mismo sistema que hizo la auditoría, que también preparó esta revisión.
+* Se cambió el título de la nota, que anunciaba un criterio.
 * [README.md](README.md) y [SUBMISSION.md](SUBMISSION.md) recogen las mismas correcciones.
 * `check.py` y `checks.txt` no se han tocado.
 

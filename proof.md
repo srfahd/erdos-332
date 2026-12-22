@@ -1,4 +1,4 @@
-# A Sidon packing criterion for recurrent differences
+# Elementary observations on recurrent differences and bounded gaps
 
 Fahd AfwAllah · 21 December 2026 · revised 22 December 2026
 
