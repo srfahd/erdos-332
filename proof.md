@@ -87,7 +87,7 @@ For the second assertion use the same schedule and append a scheduled pair if $d
 
 ## 4. Why cardinality alone misses some cases
 
-The upper Banach density is the limit superior, as $L$ tends to infinity, of the maximal occupied fraction of an interval of $L$ consecutive positive integers. Positive upper Banach density of $A$ implies a uniform bound on the size of finite sets $F$ with bounded deficit. For example, take intervals of increasing lengths with density tending to $\delta>0$. Each fixed translate has the same limiting density along them. The pairwise intersections are finite, so $|F|\delta\le1$.
+The upper Banach density is the limit superior, as $L$ tends to infinity, of the maximal occupied fraction of an interval of $L$ consecutive positive integers. Positive upper Banach density of $A$ implies a uniform bound on the size of finite sets $F$ with bounded deficit. For example, take intervals of increasing lengths with density tending to $\delta>0$. Each fixed translate has the same limiting density along them. The pairwise intersections are finite, so $|F|\delta\le1$. A maximal such $F$ then shows, as in the proof of Corollary 6, that $D(A)$ is syndetic. This statement and its version for finite intersections, which is Corollary 6 with inputs of the first kind only, are called the density theorem below. Its sources are in §7.
 
 For a contrasting example let $A$ be a union of pairs $x_n,x_n+d_n$, with every positive odd value visited infinitely often by $d_n$ and no even values visited. Choose $x_1=1$ and $x_{n+1}=2(x_n+d_n)+1$. The separations between blocks tend to infinity. Thus $D(A)$ is the odd numbers and arbitrarily many even translates have bounded deficit on every finite subfamily. Theorem 1 applies with $m=2$. This also shows that $A$ has zero upper Banach density by the preceding bound.
 
@@ -121,6 +121,8 @@ Now arrange the first $n$ weights in increasing order. By the preceding remark t
 
 Indeed, each input of the second kind supplies all multiples of $q_i$ by the same proof with distances scaled. Let $q$ be their least common multiple, or 1 for the empty family. In $q\mathbb Z$ choose a maximal finite family $F$ of shifts such that for each distinct pair at least one of the positive-density inputs has finite intersection between the two translates. Such a maximal family exists. Color each pair by one witnessing input and use the finite Ramsey theorem and §4, since any clique of color $i$ has size at most $1/\delta_i$ where $\delta_i$ is that input's upper Banach density. If there are no positive-density inputs use $`F=\{0\}`$. Each $z\in q\mathbb Z$ above $\max F$ has $z-f$ in every $D(A_i)$ for some $f\in F$ by maximality. For each $a\ge1$ choose $z$ to be the first multiple of $q$ at least $a+\max F$. Then $z-f$ lies between $a$ and $a+q-1+\max F-\min F$, as required. $\square$
 
+**Remark (Corollary 6 is a case of Theorem 7).** An input of the second kind has $D(A_i)\supseteq q_i\mathbb N$, and $q_i\mathbb N$ is the set of recurrent differences of the multiples of $q_i$, a set of density $1/q_i$. By the remark after the proof of Theorem 7, every input allowed in Corollary 6 therefore passes the test of §6. So Corollary 6 is a special case of Theorem 7, and its conclusion follows from the density theorem.
+
 **Sharpness in the weights.** If the bound on $w_{j+1}-2S_j$ is dropped, even the full set $P=\bigcup_j P_j$ can fail. Take $w_j=4^{j-1}$. Every positive difference has a largest nonzero signed digit and so lies in some $[w_j-S_{j-1},w_j+S_{j-1}]$. These intervals have unbounded intervening gaps. Full translated copies of each $P_n$ occur arbitrarily far out by adding a later weight. Even replacing the constant 2 by $2+\eta$ for any $\eta>0$ fails, using $w_1=1$ and $w_{j+1}=\lceil(2+\eta)S_j\rceil$ for $j\ge1$. Here $w_j-S_{j-1}$ increases strictly and the same interval argument applies. In these examples use $A=1+P$ to ensure positivity. The gap bound $K$ itself is attained by $w_j=K3^{j-1}$, for which all differences are multiples of $K$.
 
 **Sharpness in the density, even uniformly in the level.** Take $w_j=3^{j-1}$. The full $P$ consists of the nonnegative integers with ternary digits in $`\{0,1\}`$. Its translate by 1 has zero upper Banach density, since every interval of length $3^h$ meets at most two aligned blocks of that length and each contains at most $2^h$ points. It meets the hypotheses with $K=1$ by adding a single later weight to each pattern and translating by 1.
@@ -135,7 +137,7 @@ Yet $D(A)$ is not syndetic. In the unique balanced ternary expansion of a differ
 
 have that forbidden pattern, since the low signed digits fill the indicated offsets by the induction in Theorem 5 with $K=1$. These missing intervals have lengths $3^{l_j}\to\infty$. This proves that no fixed density below one suffices in Theorem 5, even for these weights, a single set, and copies present at every scale. $\square$
 
-## 6. A second weakening of positive density with a sharp error budget
+## 6. A finite dense-model condition with a linear exception budget
 
 The following condition treats the inputs separately without specifying any weights. Say that a set $A$ passes the following test for some $\delta>0$ and $C_0\ge0$. For arbitrarily large $N$ there exists $B_N\subseteq[1,N]$ with $|B_N|\ge\delta N$ such that all but at most $C_0 N$ unordered pairs $b<c$ in $B_N$ admit an integer $t\ge0$ with
 
@@ -143,7 +145,7 @@ The following condition treats the inputs separately without specifying any weig
  b+t,\ c+t\in A.
 ```
 
-The shift may depend on the pair, and a single occurrence suffices. Positive upper Banach density implies this condition by taking $B_N$ from a dense interval and translating back into $[1,N]$. The converse fails even when $B_N=[1,N]$ and there are no exceptions. For instance, take superseparated pairs as in §4 with each positive distance visited infinitely often. The gaps between consecutive pairs tend to infinity, so in the tail beyond any fixed separation $M$ an interval of length $L$ meets at most $1+L/M$ pairs. This gives zero upper Banach density.
+The shift may depend on the pair, and only one occurrence is required for each pair. Even so, because the shift is forward and $N$ is unbounded, whether a set passes the test for some choice of $\delta$ and $C_0$ depends only on its recurrent differences, as the remark after the proof of Theorem 7 makes precise. Positive upper Banach density implies this condition by taking $B_N$ from a dense interval and translating back into $[1,N]$. The converse fails even when $B_N=[1,N]$ and there are no exceptions. For instance, take superseparated pairs as in §4 with each positive distance visited infinitely often, so that $D(A)=\mathbb N$ by construction. The gaps between consecutive pairs tend to infinity, so in the tail beyond any fixed separation $M$ an interval of length $L$ meets at most $1+L/M$ pairs. This gives zero upper Banach density.
 
 **Theorem 7.** If each input passes this test, possibly with different parameters and different sequences of $N$, their common recurrent set is syndetic. These inputs can also replace any positive-density inputs in Corollary 6.
 
@@ -162,6 +164,24 @@ Let $F$ be any finite nonempty family of integer shifts with pairwise finite int
 ```
 
 Letting $N$ increase along the test sequence gives $|F|\le1/\rho$. This replaces the bound in §4 in the Ramsey and maximality argument of Corollary 6, including the case $q=1$. $\square$
+
+**Remark (exact scope of the test).** For $d\ge1$ let $M(d)$ be the supremum of the $a\in A$ with $a+d\in A$, or zero if there is no such $a$. Thus $M(d)=\infty$ exactly when $d\in D(A)$, and a pair $b<c$ admits a shift $t\ge0$ if and only if $b\le M(c-b)$.
+
+First take $B_N=[1,N]$. The exceptional pairs of $[1,N]$ number $\sum\max(0,N-d-M(d))$, the sum being over the $d<N$ outside $D(A)$, and each such $d$ contributes $N-O_d(1)$. Hence the test holds with $B_N=[1,N]$ and constant $C_0$ if and only if at most $C_0$ positive integers are missing from $D(A)$. It holds without exceptions if and only if $D(A)=\mathbb N$.
+
+In general the following are equivalent.
+
+1. $A$ passes the test for some $\delta>0$ and $C_0\ge0$.
+2. There is $\gamma>0$ such that for every $L\ge1$ some $B\subseteq[1,L]$ with $|B|\ge\gamma L$ has all its positive differences in $D(A)$.
+3. $D(A)\supseteq D(A')$ for some $A'\subseteq\mathbb N$ of positive upper Banach density.
+
+Assume 1 and let $U_N$ and $\rho$ be as in the proof of Theorem 7. Fix $L$ and let $H$ be the maximum of $M(d)$ over the $d<L$ outside $D(A)$, or zero if there are none. Two elements $b<c$ of $U_N$ with $b>H$ and $c-b<L$ satisfy $b\le M(c-b)$, so $c-b\in D(A)$. The interval $(H,N]$ is covered by at most $(N-H)/L+1$ windows of length $L$ and contains at least $\rho N-H$ points of $U_N$. For large $N$ some window contains at least $\rho L/2$ of them. Translating these points into $[1,L]$ gives 2 with $\gamma=\rho/2$. Conversely, with $B_N$ equal to the set $B$ of 2 for $L=N$, the set $A$ passes the test with $\delta=\gamma$ and no exceptions, which is 1. In particular the exceptions can always be removed at the cost of a smaller $\delta$.
+
+Assume 2. For each $k\ge0$ choose such a set $B_k\subseteq[1,4^k]$, and let $A'=\bigcup_k(4^k+B_k)$. The block of index $k$ lies in $(4^k,2\cdot4^k]$, so the upper Banach density of $A'$ is at least $\gamma$ and its upper density is at least $\gamma/2$. If two points lie in different blocks and the later block has index $k$, their difference exceeds $2\cdot4^{k-1}$. So each fixed $d$ is a difference of points of different blocks only finitely often, and $D(A')\subseteq D(A)$. This is 3. Assume 3, let $\beta$ be the upper Banach density of $A'$ and fix $L$. In an interval of length $\ell$ in which $A'$ has density at least $3\beta/4$, at least $\beta\ell/(2L)-1$ of the disjoint windows $(x,x+L]$ contain at least $\beta L/4$ points of $A'$. Since $\ell$ is unbounded, there are infinitely many such windows. Infinitely many of them carry the same pattern $`B=(A'-x)\cap[1,L]`$, whose positive differences therefore lie in $D(A')$. This is 2 with $\gamma=\beta/4$. $\square$
+
+So passing the test for some parameters is a property of the set $D(A)$ alone, and Theorem 7 covers exactly the sets $D(A)$ that contain the recurrent differences of some set of positive upper Banach density. For these, and for finite intersections of them, the conclusion follows from the density theorem, since supersets of syndetic sets are syndetic. In this sense Theorem 7 is the density theorem expressed through finite dense models. As far as the sets $D(A)$ are concerned it does not go beyond that theorem, although the input set $A$ itself may have zero upper Banach density.
+
+The proof also shows that upper density can replace upper Banach density in 3. By Theorem 3 of Stewart and Tijdeman, the sets $D(A)$ covered by Theorem 7 are then exactly the sets of recurrent differences of sets of positive upper density. The step from 3 to 2, the extraction of recurring finite dense patterns, is the first step of their proof of Theorem 1, and the step from 2 to 3, the placing of such patterns in separated blocks, is its last step. Their bound on the gaps, in Theorem 2, starts from condition 2. See §7.
 
 **Sharpness.** For any nonnegative $h(N)\to\infty$ the allowance $Nh(N)$ fails even with $B_N=[1,N]$. Put one pair $x_d,x_d+d$ for each $d=1,2,\ldots$ in order. Choose the starts recursively with the gap after the preceding pair at least $d$ and $x_d\ge N$ for every $N$ with $h(N)\le d$. There are finitely many such $N$ for each $d$. Every fixed distance occurs only finitely often, since all sufficiently late cross gaps exceed it. Yet for any $N$, every pair of distance $d\ge h(N)$ in $[1,N]$ can be shifted forward to its designated pair. At most $Nh(N)$ pairs remain. Thus the enlarged allowance does not even force a single positive recurrent difference. $\square$
 
